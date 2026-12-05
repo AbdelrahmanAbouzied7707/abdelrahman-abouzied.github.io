@@ -1,10 +1,10 @@
-# Abdelrahman's Engineering Notebook
+# Abdelrahman Abouzied
 
-This repository contains my personal engineering logs, project documentation, and learning notes. 
+Source repository for my personal website, which acts as a detailed portfolio. I use it to document projects, publish technical writing, and keep a record of my work and goals.
 
- **[Read the live notebook here](https://abdelrahmanmagdy7077.github.io/Abdelrahman_Engineering_Notebook/)**
+**[View the live site here](https://abdelrahmanabouzied7707.github.io/abdelrahman-abouzied.github.io/)**
 
 ## Projects
-- **16-Bit HDL Microarchitecture:** Implementing a custom 16-bit CPU, ALU, and memory system from the ground up using a simplified beginner Hardware Description Language.
- 
-*(This site is built and deployed using [MkDocs](https://www.mkdocs.org/)).*
+- **16-Bit HDL Microarchitecture:** Implementing a custom 16-bit CPU, ALU, and memory hierarchy from the ground up in structural Hardware Description Language.
+
+*(Built and deployed using [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)).*
