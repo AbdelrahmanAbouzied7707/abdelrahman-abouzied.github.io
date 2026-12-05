@@ -1,6 +1,7 @@
-site_name: Abdelrahman's Engineering Notebook
-site_url: https://abdelrahmanmagdy7077.github.io/Abdelrahman-Engineering-Notebook/
-repo_url: https://github.com/abdelrahmanmagdy7077/Abdelrahman-Engineering-Notebook
+site_name: Abdelrahman Abouzied
+site_url: https://abdelrahman-abouzied.github.io/
+repo_url: https://github.com/abdelrahman-abouzied/abdelrahman-abouzied.github.io
+repo_name: abdelrahman-abouzied.github.io
 
 theme:
   name: material
