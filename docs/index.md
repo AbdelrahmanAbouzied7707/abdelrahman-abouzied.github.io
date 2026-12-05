@@ -1,39 +1,59 @@
-## Introduction
+---
+hide:
+  - navigation
+  - toc
+---
 
-Hi, I am Abdelrahman Abouzied. I created this site to freely log my progress on various projects and document my learning journey. This homepage provides a general overview of who I am, my career goals, values, ambitions, and current projects.
+<div class="hero-banner" style="background-image: linear-gradient(135deg, rgba(13, 148, 136, 0.85), rgba(15, 23, 42, 0.95)), url('assets/images/banner.jpg');">
+  <h1>Abdelrahman Abouzied</h1>
+  <p>Low-level computer architecture, discrete digital logic, and RTL hardware verification—documented from first principles.</p>
+  <a href="about/" class="md-button md-button--primary">About Me</a>
+  <a href="16-Bit HDL Microarchitecture/Intro/" class="md-button">Explore Projects</a>
+</div>
 
+<div class="band-alt" markdown="1">
+<div class="band-inner" markdown="1">
+<div class="bio-row" markdown="1">
+
+![Abdelrahman Abouzied](assets/images/me.jpg)
+
+<div class="bio-text" markdown="1">
 ## Who Am I
 
-I am an Egyptian engineering student with a strong focus on electronics. The career path I am pursuing is rooted in low-level computer architecture, with a massive interest in FPGA development. Ultimately, my dream career lies in ASIC design, VLSI, or hardware verification. I am fascinated by how a component as simple as a transistor revolutionized human history, shaping the scale of our present world. Even more fundamentally, the discovery of electricity completely altered the course of humanity, and knowing it was harnessed so recently in our history is genuinely unbelievable.
+I am an Egyptian engineering student with a strong focus on electronics. The career path I am pursuing is rooted in low-level computer architecture, with a massive interest in FPGA development, ASIC design, VLSI, and hardware verification.
 
-I love to learn, and I want to keep learning for as long as I can. However, I strongly believe that learning must serve a pragmatic purpose. As much as I enjoy acquiring knowledge, I love implementing what I have learned to build something meaningful. I am lucky enough to have found a field that perfectly aligns with my love for learning, my drive to implement theory, and my passion for the entire technology stack, from a single electron all the way up to high level programming languages.
+I learn by doing—taking theory from a single transistor all the way up to working processors and hardware description languages.
 
-## Philosophy of Learning
+[Read my philosophy & full story →](about.md)
+</div>
 
-My philosophy is simple: I learn by doing. If I am going to invest a lot of time learning something, I have to use it and implement it in a meaningful way.
+</div>
+</div>
+</div>
 
-I completely avoid blindly copying tutorials for my projects. While I allow myself to follow step by step guides when initially grasping a new subject, since, like most people, I learn best through hands on implementation, I always make sure never to copy and paste when building a project of my own.
+<div class="band-plain" markdown="1">
+<div class="band-inner" markdown="1">
 
-Why? Because that is how true learning happens. It is the best way to prove you actually understand a concept. Finally, what makes an engineer unique and opens the door to real discovery is the willingness to go beyond what the teacher taught and build something new and original.
+## Featured Projects
 
-## How I Use AI
+<div class="photo-grid" markdown="1">
 
-I believe Large Language Models will be one of the most influential discoveries of this century, as historically groundbreaking as the internet. Yet, I think it will be a double edged sword, very similar to the internet itself. Personally, I love to use AI as a tool. Heck, I would be a fool not to. However, I like to think of this analogy: a lot of people use AI as a crutch, one they will eventually not be able to walk without. This over reliance creates a dependence on a tool, which in my opinion is a fatal mistake. Because humans naturally gravitate toward an easier path, this dependence over time will lead us to take shortcuts in our learning journey. This will ultimately result in a weaker understanding of many fields for the individual.
+<div class="photo-card" markdown="1">
+[![16-Bit HDL Microarchitecture](assets/images/hack-cpu.png)](16-Bit HDL Microarchitecture/Intro.md)
+16-Bit HDL Microarchitecture
+</div>
 
-So, how do I use AI? I like to use AI for tasks that I am fully capable of doing myself, but that it can execute faster and more efficiently. The key condition is this: I only use it if doing the task manually would not yield any valuable knowledge or experience. If I stand to learn something, it is always better to do it myself. Examples include improving the inconsistent structure of a long essay I am writing, organizing my code cleanly after I have already written the logic, researching specific sources, or structuring project milestones into a well made document.
+<div class="photo-card" markdown="1">
+[![Discrete 8-Bit Breadboard Computer](assets/images/breadboard-8bit.jpg)](#)
+Discrete 8-Bit Breadboard Computer
+</div>
 
-## Current Focus
+<div class="photo-card" markdown="1">
+[![Logic Analyzer Verification](assets/images/logic-analyzer.png)](#)
+Hardware Bring-Up & Verification
+</div>
 
-Right now, I am heavily focused on understanding and implementing computer architecture from first principles. My primary project involves building a computer from scratch using discrete logic on breadboards. Eventually, I plan to take this foundational knowledge and apply it to PCB design, with the goal of successfully routing, printing, and soldering a custom board.
+</div>
 
-My next major goal is diving into FPGAs. These circuits absolutely fascinate me. The amount of potential these boards unlock is endless, and the skill ceiling is as high as the sky. I was genuinely shocked when I first learned that such powerful hardware is readily available for hobbyists to acquire and master.
-
-## Project Directory
-
-* **16-Bit HDL Microarchitecture:** Implementing a custom 16-bit CPU, ALU, and memory system from the ground up using a simplified beginner Hardware Description Language.
-
-## Connect
-
-* [LinkedIn](https://linkedin.com/in/abdelrahman-abouzeid-96145b372)
-* [GitHub](https://github.com/abdelrahmanmagdy7077/)
-
+</div>
+</div>
