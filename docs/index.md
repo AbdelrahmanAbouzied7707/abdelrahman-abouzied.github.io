@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-<div class="hero-banner" style="background-image: linear-gradient(135deg, rgba(13, 148, 136, 0.85), rgba(15, 23, 42, 0.95)), url('assets/images/banner.jpg');">
+<div class="hero-banner" style="background-image: linear-gradient(135deg, rgba(13, 148, 136, 0.85), rgba(15, 23, 42, 0.95)), url('assets/images/workbench.jpg');">
   <h1>Abdelrahman Abouzied</h1>
   <p>Low-level computer architecture, discrete digital logic, and RTL hardware verification—documented from first principles.</p>
   <a href="about/" class="md-button md-button--primary">About Me</a>
@@ -20,9 +20,9 @@ hide:
 <div class="bio-text" markdown="1">
 ## Who Am I
 
-I am an Egyptian engineering student with a strong focus on electronics. The career path I am pursuing is rooted in low-level computer architecture, with a massive interest in FPGA development, ASIC design, VLSI, and hardware verification.
+I am an Egyptian electronics engineering student with a strong focus on low level computer architecture, FPGA development, ASIC design, VLSI, and hardware verification.
 
-I learn by doing—taking theory from a single transistor all the way up to working processors and hardware description languages.
+One of my main goals in life is to leave a genuine, positive impact on whatever field I end up working in, rather than just passing through it. I believe the best way to make that kind of contribution is to pursue work you truly love, regardless of the difficulty or challenges along the way. While I have a deep appreciation for theory and understanding how things work at a fundamental level, what drives me even more is taking whatever knowledge I acquire and putting it to practical, useful work to solve real problems.
 
 [Read my philosophy & full story →](about.md)
 </div>
@@ -49,7 +49,7 @@ Discrete 8-Bit Breadboard Computer
 </div>
 
 <div class="photo-card" markdown="1">
-[![Logic Analyzer Verification](assets/images/logic-analyzer.png)](#)
+[![Logic Analyzer Verification](assets/images/logic-analyzer.jpg)](#)
 Hardware Bring-Up & Verification
 </div>
 

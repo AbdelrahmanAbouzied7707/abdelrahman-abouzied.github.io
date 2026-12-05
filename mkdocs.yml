@@ -26,7 +26,6 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - navigation.sections
     - navigation.top
     - content.code.copy
 
@@ -60,7 +59,20 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - About Me: about.md
   - 16-Bit HDL Microarchitecture:
       - Introduction: 16-Bit HDL Microarchitecture/Intro.md
       - Logic: 16-Bit HDL Microarchitecture/Logic.md
       - Arithmetic: 16-Bit HDL Microarchitecture/Arithmetic.md
+  - 8-Bit Computer:
+      - Overview: 8-bit-computer/index.md
+      - Build Log: 8-bit-computer/log.md
+      - Modules:
+          - Clock: 8-bit-computer/clock.md
+          - Registers: 8-bit-computer/registers.md
+          - ALU: 8-bit-computer/alu.md
+          - RAM: 8-bit-computer/ram.md
+          - Program Counter: 8-bit-computer/program-counter.md
+          - Output Register: 8-bit-computer/output-register.md
+          - CPU Control Logic: 8-bit-computer/cpu-control-logic.md
+          - Combining Modules: 8-bit-computer/combining-modules.md
